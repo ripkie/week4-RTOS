@@ -139,7 +139,7 @@ Digunakan untuk sinkronisasi antara ISR dan LED Task.
 
 ## Simulasi Suhu Abnormal
 
-![Simulasi Suhu Abnormal](./assets/simulasi-suhu-abnormal.png)
+
 
 ---
 

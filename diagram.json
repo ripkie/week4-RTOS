@@ -1,0 +1,244 @@
+{
+    "version": 1,
+    "author": "Muhammad Rifki Widya Ramadhan",
+    "editor": "wokwi",
+    "parts": [
+        {
+            "type": "wokwi-breadboard-half",
+            "id": "bb1",
+            "top": -89.4,
+            "left": -333.2,
+            "attrs": {}
+        },
+        {
+            "type": "board-esp32-devkit-c-v4",
+            "id": "esp",
+            "top": -384,
+            "left": 62.44,
+            "attrs": {}
+        },
+        {
+            "type": "wokwi-dht22",
+            "id": "dht1",
+            "top": -258.9,
+            "left": 369,
+            "attrs": {}
+        },
+        {
+            "type": "wokwi-pushbutton",
+            "id": "btn1",
+            "top": -41.8,
+            "left": -240,
+            "attrs": {
+                "color": "green",
+                "xray": "1"
+            }
+        },
+        {
+            "type": "wokwi-led",
+            "id": "led1",
+            "top": -42,
+            "left": 407,
+            "attrs": {
+                "color": "red"
+            }
+        },
+        {
+            "type": "wokwi-led",
+            "id": "led2",
+            "top": 82.8,
+            "left": 407,
+            "attrs": {
+                "color": "limegreen"
+            }
+        },
+        {
+            "type": "wokwi-resistor",
+            "id": "r1",
+            "top": 119.15,
+            "left": 508.8,
+            "rotate": 180,
+            "attrs": {
+                "value": "220"
+            }
+        },
+        {
+            "type": "wokwi-resistor",
+            "id": "r2",
+            "top": -5.35,
+            "left": 507.4,
+            "rotate": 180,
+            "attrs": {
+                "value": "220"
+            }
+        }
+    ],
+    "connections": [
+        [
+            "esp:TX",
+            "$serialMonitor:RX",
+            "",
+            []
+        ],
+        [
+            "esp:RX",
+            "$serialMonitor:TX",
+            "",
+            []
+        ],
+        [
+            "esp:3V3",
+            "bb1:tp.21",
+            "green",
+            [
+                "h0"
+            ]
+        ],
+        [
+            "bb1:tp.25",
+            "dht1:VCC",
+            "green",
+            [
+                "v-28.5",
+                "h318.4"
+            ]
+        ],
+        [
+            "esp:GND.1",
+            "bb1:tn.21",
+            "black",
+            [
+                "h-143.85",
+                "v163.3"
+            ]
+        ],
+        [
+            "bb1:tn.25",
+            "dht1:GND",
+            "black",
+            [
+                "v-0.1",
+                "h404.8"
+            ]
+        ],
+        [
+            "dht1:SDA",
+            "esp:4",
+            "#8f4814",
+            [
+                "v19.2",
+                "h-57.5",
+                "v-115.2",
+                "h-172.8"
+            ]
+        ],
+        [
+            "bb1:15t.c",
+            "bb1:tn.22",
+            "green",
+            [
+                "h9.6",
+                "v-38.4",
+                "h104"
+            ]
+        ],
+        [
+            "bb1:8t.c",
+            "esp:27",
+            "green",
+            [
+                "h-9.6",
+                "v-124.8",
+                "h278.4",
+                "v-115.2"
+            ]
+        ],
+        [
+            "btn1:1.l",
+            "bb1:8t.b",
+            "",
+            [
+                "$bb"
+            ]
+        ],
+        [
+            "btn1:2.l",
+            "bb1:8t.d",
+            "",
+            [
+                "$bb"
+            ]
+        ],
+        [
+            "btn1:1.r",
+            "bb1:15t.b",
+            "",
+            [
+                "$bb"
+            ]
+        ],
+        [
+            "btn1:2.r",
+            "bb1:15t.d",
+            "",
+            [
+                "$bb"
+            ]
+        ],
+        [
+            "led2:C",
+            "bb1:tn.24",
+            "black",
+            [
+                "v19.2",
+                "h-86",
+                "v-182.4",
+                "h-376"
+            ]
+        ],
+        [
+            "bb1:tn.23",
+            "led1:C",
+            "black",
+            [
+                "v86.3",
+                "h433.6"
+            ]
+        ],
+        [
+            "led2:A",
+            "r1:2",
+            "green",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "led1:A",
+            "r2:2",
+            "green",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "esp:18",
+            "r2:1",
+            "violet",
+            [
+                "h403.2",
+                "v278.4"
+            ]
+        ],
+        [
+            "esp:19",
+            "r1:1",
+            "violet",
+            [
+                "h422.4",
+                "v364.8"
+            ]
+        ]
+    ],
+    "dependencies": {}
+}

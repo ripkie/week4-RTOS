@@ -133,13 +133,13 @@ Digunakan untuk sinkronisasi antara ISR dan LED Task.
 
 ## Simulasi Suhu Normal
 
-![Simulasi Suhu Normal](./assets/simulasi-suhu-normal.png)
+
 
 ---
 
 ## Simulasi Suhu Abnormal
 
-
+![Simulasi Suhu Abnormal](./assets/simulasi-suhu-abnormal.png)
 
 ---
 
